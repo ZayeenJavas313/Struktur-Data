@@ -1,0 +1,5 @@
+Program ini dibuat untuk memenuhi tugas mata kuliah Struktur Data dengan tujuan memahami penerapan array statis dalam menyimpan data mahasiswa.
+
+Pada program ini diterapkan beberapa operasi dasar array, seperti penambahan data di awal, di posisi tertentu, dan di akhir, serta penghapusan data dari awal, posisi tertentu, akhir, dan berdasarkan NIM.
+
+Selain itu, program dilengkapi dengan validasi input untuk memastikan data NIM berupa angka dan nama berupa huruf, sehingga data yang disimpan sesuai dengan ketentuan.
